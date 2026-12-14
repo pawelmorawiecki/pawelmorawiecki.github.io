@@ -10,6 +10,9 @@ permalink: /publications/
 ## Selected publications
 
 ### 2026
+* Jaroslaw Janas, Pawel Morawiecki, Josef Pieprzyk:
+Lagrange Interpolation-Based Multi-Bit Watermark for Large Language Models. IEEE Access 14: 177747-177765 (2026) [pdf](/assets/images/lagrange.pdf)
+
 * Michal Pietruszka, Lukasz Borchmann, Aleksander Jedrosz, Pawel Morawiecki:
 Can Models Help Us Create Better Models? Evaluating LLMs as Data Scientists. EACL 2026, 19th Conference of the European Chapter of the Association for Computational Linguistics. [pdf](/assets/images/EACL_2026.pdf)
 
